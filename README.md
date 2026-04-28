@@ -60,12 +60,12 @@ To ensure robustness, the following pipeline is applied:
 
 ### Citation
 If you use this work or the PSMCMD dataset, please cite:
-@article{jain2025psmcmd,
-  \bibitem{jain2025psmcmd}
-Anand and Anand Kumar Jain,
-``PSMCMD,''
-Mendeley Data, V1, 2025,
-doi: 10.17632/5555cvmmgb.1.
+\bibitem{jain2026psmcmd}
+Anand, A. K. J., Nain, N., \& Jain, A. (2026). 
+\newblock {PSMCMD}. 
+\newblock \emph{Mendeley Data}, V7. 
+\newblock \url{https://doi.org/10.17632/5555cvmmgb.7}
+
 
 \bibitem{jain2025attention}
 A. K. Jain and N. Nain, "Attention-Enhanced Hybrid CNN Architecture for Multi-Crop and Multi-Disease Classification: A Case Study on Papaya and Sugarcane," in \textit{10th International Conference on Computer Vision and Image Processing (CVIP 2025)}, Springer, 2025, pp. 20--31.	
